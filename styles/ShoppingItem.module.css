@@ -1,0 +1,137 @@
+.itemCard {
+  background-color: #FFE600;
+  border: 5px solid #000000;
+  box-shadow: 6px 6px 0 #000000;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-radius: 0;
+}
+
+.completedCard {
+  background-color: #00FF44;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.checkbox {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border: 5px solid #000000;
+  cursor: pointer;
+  appearance: none;
+  background-color: #FFFFFF;
+  border-radius: 0;
+  position: relative;
+}
+
+.checkbox:checked {
+  background-color: #FFFFFF;
+}
+
+.checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #000000;
+  font-size: 1.75rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.itemText {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #000000;
+  word-break: break-word;
+}
+
+.editInput {
+  flex: 1;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #000000;
+  background-color: #FFFFFF;
+  border: 3px solid #000000;
+  padding: 0.5rem;
+  border-radius: 0;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.editButton {
+  background-color: #2979FF;
+  border: 4px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  padding: 0.75rem 1rem;
+  font-size: 1.25rem;
+  min-width: 60px;
+  height: 50px;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editButton:active {
+  box-shadow: 2px 2px 0 #000000;
+}
+
+.deleteButton {
+  background-color: #FF3B30;
+  border: 4px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  padding: 0.75rem 1rem;
+  font-size: 1.25rem;
+  min-width: 60px;
+  height: 50px;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deleteButton:active {
+  box-shadow: 2px 2px 0 #000000;
+}
+
+@media (max-width: 768px) {
+  .itemCard {
+    flex-direction: column;
+    align-items: stretch;
+    border: 4px solid #000000;
+    box-shadow: 4px 4px 0 #000000;
+    padding: 1rem;
+  }
+
+  .leftSection {
+    gap: 1rem;
+  }
+
+  .buttonGroup {
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .editButton,
+  .deleteButton {
+    flex: 1;
+    border: 3px solid #000000;
+    box-shadow: 3px 3px 0 #000000;
+  }
+}
